@@ -1,0 +1,1 @@
+Verifies correct AW, W, B, AR, and R channel operations
